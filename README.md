@@ -338,3 +338,20 @@
 
 注：生成片段不能保证人物跨镜长相一致，历史服装与场景细节需人工筛选；配音、字幕、配乐与合成在剪映完成。
 
+---
+
+## 16. GitHub 四款 Skill 学习笔记（2026-11-30）
+
+新增 `GitHub四款Skill学习笔记.md`。用户点名要学 hyperframes、career-ops、nuwa-skill、huashu-design——**四个都在 GitHub 上**（已用 API 核实存在与元数据），本次实际读取了四份 README 原文。
+
+| Skill | 仓库 | Star（11-30 快照） | 一句话 |
+| -- | -- | -- | -- |
+| hyperframes | `heygen-com/hyperframes` | 93,109 | 写 HTML 渲染成 MP4，HeyGen 开源 AI 视频编辑器 |
+| career-ops | `career-ops-hq/career-ops` | 85,681 | 开源 AI 求职 agent，本地运行、人在环内 |
+| nuwa-skill | `alchaincyf/nuwa-skill` | 39,391 | 蒸馏任何人的思维方式成可运行 Skill |
+| huashu-design | `alchaincyf/huashu-design` | 31,305 | 一句话产出可交付设计（网页/PPTX/动画/图文） |
+
+笔记逐款记了定位、核心机制、可借鉴点，并做横向对比：hyperframes 的 HTML→MP4 可能补上「不能合成成片」的短板；nuwa 的先验快照+封存盲测可用于更可靠的自学验证；career-ops 用代码而非提示词保证「人不离环」；huashu-design 的「六候选→三版真实视觉→人选」比一次给一版更尊重判断。
+
+注：只读取了 README，未安装运行、未逐文件审查子文档；star 为快照会变化。
+
